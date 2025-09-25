@@ -5,10 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dezign Hair - New Vision For Your Hair</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
+    <!-- Translucent Sticky Navigation -->
     <header class="header">
         <nav class="navbar">
             <div class="nav-container">
@@ -18,7 +19,9 @@
                 </div>
                 <ul class="nav-menu">
                     <li><a href="#home">Home</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
                     <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
                     <li><a href="#booking">Book Now</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
@@ -32,195 +35,519 @@
     </header>
 
     <main>
+        <!-- Hero Section with Modern Design -->
         <section id="home" class="hero">
+            <div class="hero-background"></div>
             <div class="hero-content">
-                <h1>House of Colour</h1>
-                <p class="hero-subtitle">Happiness is a new haircut</p>
-                <p class="hero-description">Welcome to Dezign Hair, your premier unisex salon where creativity meets excellence. Experience our passion for transforming your look with our expert stylists.</p>
-                <a href="#booking" class="cta-button">Book Your Appointment</a>
-            </div>
-            <div class="hero-image">
-                <i class="fas fa-cut hero-icon"></i>
-            </div>
-        </section>
-
-        <section id="services" class="services">
-            <div class="container">
-                <h2>Our Services</h2>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <i class="fas fa-cut"></i>
-                        <h3>Hair Cut & Styling</h3>
-                        <p>Professional cuts and styling for all hair types</p>
-                        <span class="price">From R180</span>
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="highlight">House of Colour</span><br>
+                        <span class="subtitle">& Elegance</span>
+                    </h1>
+                    <p class="hero-description">
+                        Experience luxury hair and nail artistry at Dezign Hair. Where creativity meets excellence 
+                        in our modern unisex salon designed for the discerning client.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#booking" class="cta-primary">Book Appointment</a>
+                        <a href="#gallery" class="cta-secondary">View Gallery</a>
                     </div>
-                    <div class="service-card">
-                        <i class="fas fa-palette"></i>
-                        <h3>Hair Colouring</h3>
-                        <p>Expert colour treatments and highlights</p>
-                        <span class="price">From R350</span>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Happy Clients</div>
                     </div>
-                    <div class="service-card">
-                        <i class="fas fa-spa"></i>
-                        <h3>Hair Treatments</h3>
-                        <p>Nourishing treatments for healthy hair</p>
-                        <span class="price">From R200</span>
+                    <div class="stat">
+                        <div class="stat-number">8+</div>
+                        <div class="stat-label">Years Experience</div>
                     </div>
-                    <div class="service-card">
-                        <i class="fas fa-brush"></i>
-                        <h3>Blowdry & Styling</h3>
-                        <p>Professional blowdry and special occasion styling</p>
-                        <span class="price">From R120</span>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-magic"></i>
-                        <h3>Chemical Services</h3>
-                        <p>Perms, relaxers, and straightening treatments</p>
-                        <span class="price">From R280</span>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-user-tie"></i>
-                        <h3>Men's Grooming</h3>
-                        <p>Complete grooming services for gentlemen</p>
-                        <span class="price">From R150</span>
+                    <div class="stat">
+                        <div class="stat-number">4.9</div>
+                        <div class="stat-label">★ Rating</div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="booking" class="booking-section">
+        <!-- Gallery Section with Tabs -->
+        <section id="gallery" class="gallery-section">
             <div class="container">
-                <h2>Book Your Appointment</h2>
-                <form id="bookingForm" class="booking-form">
-                    <div class="form-group">
-                        <label for="customerName">Full Name</label>
-                        <input type="text" id="customerName" name="customerName" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="customerPhone">Phone Number</label>
-                        <input type="tel" id="customerPhone" name="customerPhone" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="customerEmail">Email Address</label>
-                        <input type="email" id="customerEmail" name="customerEmail" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="serviceType">Service Required</label>
-                        <select id="serviceType" name="serviceType" required>
-                            <option value="">Select a service</option>
-                            <option value="cut-style">Hair Cut & Styling</option>
-                            <option value="colouring">Hair Colouring</option>
-                            <option value="treatment">Hair Treatment</option>
-                            <option value="blowdry">Blowdry & Styling</option>
-                            <option value="chemical">Chemical Services</option>
-                            <option value="mens-grooming">Men's Grooming</option>
-                        </select>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="appointmentDate">Preferred Date</label>
-                        <input type="date" id="appointmentDate" name="appointmentDate" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="appointmentTime">Preferred Time</label>
-                        <select id="appointmentTime" name="appointmentTime" required>
-                            <option value="">Select time</option>
-                            <option value="09:00">9:00 AM</option>
-                            <option value="09:30">9:30 AM</option>
-                            <option value="10:00">10:00 AM</option>
-                            <option value="10:30">10:30 AM</option>
-                            <option value="11:00">11:00 AM</option>
-                            <option value="11:30">11:30 AM</option>
-                            <option value="12:00">12:00 PM</option>
-                            <option value="12:30">12:30 PM</option>
-                            <option value="13:00">1:00 PM</option>
-                            <option value="13:30">1:30 PM</option>
-                            <option value="14:00">2:00 PM</option>
-                            <option value="14:30">2:30 PM</option>
-                            <option value="15:00">3:00 PM</option>
-                            <option value="15:30">3:30 PM</option>
-                            <option value="16:00">4:00 PM</option>
-                            <option value="16:30">4:30 PM</option>
-                            <option value="17:00">5:00 PM</option>
-                        </select>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="specialRequests">Special Requests (Optional)</label>
-                        <textarea id="specialRequests" name="specialRequests" rows="3" placeholder="Any specific requirements or notes..."></textarea>
-                    </div>
-                    
-                    <button type="submit" class="submit-btn">Request Appointment</button>
-                </form>
+                <div class="section-header">
+                    <h2>Our Work Gallery</h2>
+                    <p>Discover the artistry and creativity behind our transformations</p>
+                </div>
                 
-                <div id="bookingResult" class="booking-result" style="display: none;"></div>
+                <div class="gallery-tabs">
+                    <button class="tab-btn active" data-tab="hair-women">
+                        <i class="fas fa-female"></i>
+                        Hair Women
+                    </button>
+                    <button class="tab-btn" data-tab="hair-men">
+                        <i class="fas fa-male"></i>
+                        Hair Men
+                    </button>
+                    <button class="tab-btn" data-tab="nails-women">
+                        <i class="fas fa-hand-sparkles"></i>
+                        Nails Women
+                    </button>
+                    <button class="tab-btn" data-tab="nails-men">
+                        <i class="fas fa-hand-fist"></i>
+                        Nails Men
+                    </button>
+                </div>
+
+                <div class="gallery-content">
+                    <div id="hair-women" class="gallery-tab active">
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <img src="attached_assets/stock_images/professional_woman_w_66c951d5.jpg" alt="Elegant Women's Hair Style 1">
+                                <div class="gallery-overlay">
+                                    <h4>Elegant Styling</h4>
+                                    <p>Modern cut & color</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="attached_assets/stock_images/professional_woman_w_f6f0a818.jpg" alt="Elegant Women's Hair Style 2">
+                                <div class="gallery-overlay">
+                                    <h4>Luxe Treatment</h4>
+                                    <p>Professional styling</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="attached_assets/stock_images/professional_woman_w_c2f60ecc.jpg" alt="Elegant Women's Hair Style 3">
+                                <div class="gallery-overlay">
+                                    <h4>Color Transformation</h4>
+                                    <p>Expert coloring</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="hair-men" class="gallery-tab">
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <img src="attached_assets/stock_images/handsome_man_with_st_95772ae3.jpg" alt="Stylish Men's Hair Cut 1">
+                                <div class="gallery-overlay">
+                                    <h4>Modern Cut</h4>
+                                    <p>Contemporary styling</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="attached_assets/stock_images/handsome_man_with_st_a8f9d069.jpg" alt="Stylish Men's Hair Cut 2">
+                                <div class="gallery-overlay">
+                                    <h4>Classic Gentleman</h4>
+                                    <p>Refined grooming</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="attached_assets/stock_images/handsome_man_with_st_5e158c6f.jpg" alt="Stylish Men's Hair Cut 3">
+                                <div class="gallery-overlay">
+                                    <h4>Trendy Style</h4>
+                                    <p>Fashion-forward cut</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="nails-women" class="gallery-tab">
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <img src="attached_assets/stock_images/elegant_woman_manicu_4890b4ba.jpg" alt="Elegant Women's Nail Art 1">
+                                <div class="gallery-overlay">
+                                    <h4>Elegant Manicure</h4>
+                                    <p>Sophisticated design</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="attached_assets/stock_images/elegant_woman_manicu_dc29dfa3.jpg" alt="Elegant Women's Nail Art 2">
+                                <div class="gallery-overlay">
+                                    <h4>Nail Artistry</h4>
+                                    <p>Creative designs</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="attached_assets/stock_images/elegant_woman_manicu_c4ebaa63.jpg" alt="Elegant Women's Nail Art 3">
+                                <div class="gallery-overlay">
+                                    <h4>Luxury Treatment</h4>
+                                    <p>Premium service</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="nails-men" class="gallery-tab">
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <img src="attached_assets/stock_images/male_groomed_hands_m_6bb5cb34.jpg" alt="Men's Nail Care 1">
+                                <div class="gallery-overlay">
+                                    <h4>Men's Grooming</h4>
+                                    <p>Professional care</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="attached_assets/stock_images/male_groomed_hands_m_3c157af4.jpg" alt="Men's Nail Care 2">
+                                <div class="gallery-overlay">
+                                    <h4>Refined Manicure</h4>
+                                    <p>Gentleman's touch</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <img src="attached_assets/stock_images/male_groomed_hands_m_aeda0f9c.jpg" alt="Men's Nail Care 3">
+                                <div class="gallery-overlay">
+                                    <h4>Clean & Polished</h4>
+                                    <p>Subtle elegance</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section id="contact" class="contact-section">
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section">
             <div class="container">
-                <h2>Contact Us</h2>
-                <div class="contact-grid">
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h3>Location</h3>
-                                <p>71c Langerman Drive<br>Kensington</p>
+                <div class="section-header">
+                    <h2>What Our Clients Say</h2>
+                    <p>Experience the difference through our client stories</p>
+                </div>
+                
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Absolutely love my new hair! The team at Dezign Hair are true artists. The salon has such a luxurious feel and the service was impeccable."</p>
+                        <div class="client">
+                            <div class="client-info">
+                                <h4>Sarah Johnson</h4>
+                                <span>Regular Client</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Best salon experience I've ever had! The attention to detail is amazing and my nails look absolutely stunning. Highly recommend!"</p>
+                        <div class="client">
+                            <div class="client-info">
+                                <h4>Michelle Adams</h4>
+                                <span>Nail Services</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Finally found a salon that understands men's grooming. Professional service in a modern, clean environment. Will definitely be back!"</p>
+                        <div class="client">
+                            <div class="client-info">
+                                <h4>David Thompson</h4>
+                                <span>Men's Grooming</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modern Pricing Section -->
+        <section id="services" class="pricing-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Services & Pricing</h2>
+                    <p>Premium salon services with transparent pricing in South African Rand</p>
+                </div>
+                
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <div class="service-icon">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                        <h3>Hair Cut & Styling</h3>
+                        <p>Professional cuts and styling for all hair types with expert consultation</p>
+                        <div class="price-range">R180 - R350</div>
+                        <ul class="features">
+                            <li>Consultation included</li>
+                            <li>Professional wash & condition</li>
+                            <li>Expert styling</li>
+                            <li>Aftercare advice</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pricing-card featured">
+                        <div class="featured-badge">Most Popular</div>
+                        <div class="service-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Hair Colouring</h3>
+                        <p>Expert colour treatments, highlights, and color transformations</p>
+                        <div class="price-range">R350 - R800</div>
+                        <ul class="features">
+                            <li>Color consultation</li>
+                            <li>Premium products</li>
+                            <li>Multi-tonal techniques</li>
+                            <li>Color maintenance guide</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pricing-card">
+                        <div class="service-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3>Hair Treatments</h3>
+                        <p>Nourishing treatments for healthy, shiny, and manageable hair</p>
+                        <div class="price-range">R200 - R450</div>
+                        <ul class="features">
+                            <li>Deep conditioning</li>
+                            <li>Protein treatments</li>
+                            <li>Scalp therapy</li>
+                            <li>Hair repair masks</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pricing-card">
+                        <div class="service-icon">
+                            <i class="fas fa-brush"></i>
+                        </div>
+                        <h3>Blowdry & Styling</h3>
+                        <p>Professional blowdry and special occasion styling services</p>
+                        <div class="price-range">R120 - R250</div>
+                        <ul class="features">
+                            <li>Professional blowout</li>
+                            <li>Heat protection</li>
+                            <li>Special event styling</li>
+                            <li>Hair accessories</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pricing-card">
+                        <div class="service-icon">
+                            <i class="fas fa-magic"></i>
+                        </div>
+                        <h3>Chemical Services</h3>
+                        <p>Perms, relaxers, and professional straightening treatments</p>
+                        <div class="price-range">R280 - R600</div>
+                        <ul class="features">
+                            <li>Hair analysis</li>
+                            <li>Professional chemicals</li>
+                            <li>Safety protocols</li>
+                            <li>Aftercare package</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pricing-card">
+                        <div class="service-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>Men's Grooming</h3>
+                        <p>Complete grooming services designed specifically for gentlemen</p>
+                        <div class="price-range">R150 - R300</div>
+                        <ul class="features">
+                            <li>Precision cuts</li>
+                            <li>Beard trimming</li>
+                            <li>Hot towel treatment</li>
+                            <li>Styling products</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="pricing-card">
+                        <div class="service-icon">
+                            <i class="fas fa-hand-sparkles"></i>
+                        </div>
+                        <h3>Nail Services</h3>
+                        <p>Complete nail care for both men and women, from basic to luxury</p>
+                        <div class="price-range">R100 - R400</div>
+                        <ul class="features">
+                            <li>Manicure & pedicure</li>
+                            <li>Nail art & design</li>
+                            <li>Gel polish options</li>
+                            <li>Hand & foot massage</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="booking" class="booking-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Book Your Appointment</h2>
+                    <p>Experience luxury salon services - schedule your transformation today</p>
+                </div>
+                
+                <div class="booking-container">
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customerName">Full Name *</label>
+                                <input type="text" id="customerName" name="customerName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="customerPhone">Phone Number *</label>
+                                <input type="tel" id="customerPhone" name="customerPhone" required>
                             </div>
                         </div>
                         
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h3>Phone</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customerEmail">Email Address *</label>
+                                <input type="email" id="customerEmail" name="customerEmail" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="serviceType">Service Required *</label>
+                                <select id="serviceType" name="serviceType" required>
+                                    <option value="">Select a service</option>
+                                    <option value="cut-style">Hair Cut & Styling</option>
+                                    <option value="colouring">Hair Colouring</option>
+                                    <option value="treatment">Hair Treatment</option>
+                                    <option value="blowdry">Blowdry & Styling</option>
+                                    <option value="chemical">Chemical Services</option>
+                                    <option value="mens-grooming">Men's Grooming</option>
+                                    <option value="nail-services">Nail Services</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="appointmentDate">Preferred Date *</label>
+                                <input type="date" id="appointmentDate" name="appointmentDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="appointmentTime">Preferred Time *</label>
+                                <select id="appointmentTime" name="appointmentTime" required>
+                                    <option value="">Select time</option>
+                                    <option value="09:00">9:00 AM</option>
+                                    <option value="09:30">9:30 AM</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="10:30">10:30 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="11:30">11:30 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="12:30">12:30 PM</option>
+                                    <option value="13:00">1:00 PM</option>
+                                    <option value="13:30">1:30 PM</option>
+                                    <option value="14:00">2:00 PM</option>
+                                    <option value="14:30">2:30 PM</option>
+                                    <option value="15:00">3:00 PM</option>
+                                    <option value="15:30">3:30 PM</option>
+                                    <option value="16:00">4:00 PM</option>
+                                    <option value="16:30">4:30 PM</option>
+                                    <option value="17:00">5:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="specialRequests">Special Requests</label>
+                            <textarea id="specialRequests" name="specialRequests" rows="4" placeholder="Any specific requirements, color preferences, or notes for your stylist..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-calendar-check"></i>
+                            Request Appointment
+                        </button>
+                    </form>
+                    
+                    <div id="bookingResult" class="booking-result" style="display: none;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Contact Us</h2>
+                    <p>Get in touch with our luxury salon</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Visit Our Salon</h3>
+                                <p>71c Langerman Drive<br>Kensington<br>Johannesburg</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Call Us</h3>
                                 <p><a href="tel:0116227830">011 622 7830</a></p>
                             </div>
                         </div>
                         
-                        <div class="contact-item">
-                            <i class="fab fa-whatsapp"></i>
-                            <div>
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-details">
                                 <h3>WhatsApp</h3>
                                 <p><a href="https://wa.me/27783674466">078 367 4466</a></p>
                             </div>
                         </div>
                         
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h3>Email</h3>
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email Us</h3>
                                 <p><a href="mailto:dezignhair@gmail.com">dezignhair@gmail.com</a></p>
                             </div>
                         </div>
                         
-                        <div class="contact-item">
-                            <i class="fab fa-instagram"></i>
-                            <div>
-                                <h3>Instagram</h3>
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Follow Us</h3>
                                 <p><a href="https://www.instagram.com/dezign_hair?igsh=MTl1Zzd5c3JjZHMzbg==" target="_blank">@dezign_hair</a></p>
                             </div>
                         </div>
                     </div>
                     
-                    <div class="hours-info">
-                        <h3>Opening Hours</h3>
+                    <div class="hours-card">
+                        <h3><i class="fas fa-clock"></i> Opening Hours</h3>
                         <div class="hours-list">
                             <div class="hour-item">
-                                <span>Monday - Friday</span>
-                                <span>9:00 AM - 6:00 PM</span>
+                                <span class="day">Monday - Friday</span>
+                                <span class="time">9:00 AM - 6:00 PM</span>
                             </div>
                             <div class="hour-item">
-                                <span>Saturday</span>
-                                <span>8:00 AM - 4:00 PM</span>
+                                <span class="day">Saturday</span>
+                                <span class="time">8:00 AM - 4:00 PM</span>
                             </div>
                             <div class="hour-item">
-                                <span>Sunday</span>
-                                <span>Closed</span>
+                                <span class="day">Sunday</span>
+                                <span class="time">Closed</span>
                             </div>
                         </div>
                     </div>
@@ -229,15 +556,28 @@
         </section>
     </main>
 
+    <!-- Modern Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-logo">
                     <h3>Dezign Hair</h3>
                     <p>New Vision For Your Hair</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/dezign_hair?igsh=MTl1Zzd5c3JjZHMzbg==" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/27783674466">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:dezignhair@gmail.com">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
                 </div>
-                <div class="footer-links">
+                <div class="footer-info">
                     <p>&copy; 2024 Dezign Hair. All rights reserved.</p>
+                    <p>71c Langerman Drive, Kensington | 011 622 7830</p>
                 </div>
             </div>
         </div>
