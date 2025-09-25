@@ -20,7 +20,7 @@ body {
 
 /* Header and Navigation */
 .header {
-    background: linear-gradient(135deg, #2c1810 0%, #8b4513 100%);
+    background: linear-gradient(135deg, #1a4c32 0%, #2e7d32 100%);
     position: fixed;
     top: 0;
     width: 100%;
@@ -42,13 +42,13 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 2rem;
     font-weight: 700;
-    color: #d4a574;
+    color: #81c784;
     margin-bottom: -5px;
 }
 
 .logo .tagline {
     font-size: 0.8rem;
-    color: #f5e6d3;
+    color: #e8f5e8;
     font-style: italic;
 }
 
@@ -59,14 +59,14 @@ body {
 }
 
 .nav-menu a {
-    color: #f5e6d3;
+    color: #e8f5e8;
     text-decoration: none;
     font-weight: 500;
     transition: color 0.3s ease;
 }
 
 .nav-menu a:hover {
-    color: #d4a574;
+    color: #81c784;
 }
 
 .hamburger {
@@ -78,14 +78,14 @@ body {
 .hamburger span {
     width: 25px;
     height: 3px;
-    background: #f5e6d3;
+    background: #e8f5e8;
     margin: 3px 0;
     transition: 0.3s;
 }
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(135deg, #f5e6d3 0%, #e8d5b7 100%);
+    background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 100%);
     padding: 120px 20px 80px;
     display: flex;
     align-items: center;
@@ -103,28 +103,28 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 3.5rem;
     font-weight: 700;
-    color: #2c1810;
+    color: #1a4c32;
     margin-bottom: 1rem;
     line-height: 1.2;
 }
 
 .hero-subtitle {
     font-size: 1.4rem;
-    color: #8b4513;
+    color: #2e7d32;
     margin-bottom: 1.5rem;
     font-style: italic;
 }
 
 .hero-description {
     font-size: 1.1rem;
-    color: #5d4037;
+    color: #388e3c;
     margin-bottom: 2rem;
     line-height: 1.8;
 }
 
 .cta-button {
     display: inline-block;
-    background: linear-gradient(135deg, #8b4513 0%, #d4a574 100%);
+    background: linear-gradient(135deg, #2e7d32 0%, #81c784 100%);
     color: white;
     padding: 15px 30px;
     text-decoration: none;
@@ -132,12 +132,12 @@ body {
     font-weight: 600;
     font-size: 1.1rem;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    box-shadow: 0 4px 15px rgba(139, 69, 19, 0.3);
+    box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
 }
 
 .cta-button:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(139, 69, 19, 0.4);
+    box-shadow: 0 6px 20px rgba(46, 125, 50, 0.4);
 }
 
 .hero-image {
@@ -149,7 +149,7 @@ body {
 
 .hero-icon {
     font-size: 12rem;
-    color: #d4a574;
+    color: #81c784;
     opacity: 0.3;
 }
 
@@ -163,7 +163,7 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 2.5rem;
     text-align: center;
-    color: #2c1810;
+    color: #1a4c32;
     margin-bottom: 3rem;
 }
 
@@ -191,14 +191,14 @@ body {
 
 .service-card i {
     font-size: 3rem;
-    color: #d4a574;
+    color: #81c784;
     margin-bottom: 1rem;
 }
 
 .service-card h3 {
     font-family: 'Playfair Display', serif;
     font-size: 1.4rem;
-    color: #2c1810;
+    color: #1a4c32;
     margin-bottom: 1rem;
 }
 
@@ -210,21 +210,21 @@ body {
 
 .service-card .price {
     font-weight: 600;
-    color: #8b4513;
+    color: #2e7d32;
     font-size: 1.1rem;
 }
 
 /* Booking Section */
 .booking-section {
     padding: 80px 20px;
-    background: linear-gradient(135deg, #f5e6d3 0%, #e8d5b7 100%);
+    background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 100%);
 }
 
 .booking-section h2 {
     font-family: 'Playfair Display', serif;
     font-size: 2.5rem;
     text-align: center;
-    color: #2c1810;
+    color: #1a4c32;
     margin-bottom: 3rem;
 }
 
@@ -245,7 +245,7 @@ body {
     display: block;
     margin-bottom: 0.5rem;
     font-weight: 600;
-    color: #2c1810;
+    color: #1a4c32;
 }
 
 .form-group input,
@@ -264,13 +264,13 @@ body {
 .form-group select:focus,
 .form-group textarea:focus {
     outline: none;
-    border-color: #d4a574;
+    border-color: #81c784;
     background: white;
 }
 
 .submit-btn {
     width: 100%;
-    background: linear-gradient(135deg, #8b4513 0%, #d4a574 100%);
+    background: linear-gradient(135deg, #2e7d32 0%, #81c784 100%);
     color: white;
     padding: 15px;
     border: none;
@@ -283,7 +283,7 @@ body {
 
 .submit-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(139, 69, 19, 0.3);
+    box-shadow: 0 6px 20px rgba(46, 125, 50, 0.3);
 }
 
 .booking-result {
@@ -317,7 +317,7 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 2.5rem;
     text-align: center;
-    color: #2c1810;
+    color: #1a4c32;
     margin-bottom: 3rem;
 }
 
@@ -337,14 +337,14 @@ body {
 
 .contact-item i {
     font-size: 1.5rem;
-    color: #d4a574;
+    color: #81c784;
     margin-right: 1rem;
     margin-top: 0.2rem;
 }
 
 .contact-item h3 {
     font-family: 'Playfair Display', serif;
-    color: #2c1810;
+    color: #1a4c32;
     margin-bottom: 0.5rem;
 }
 
@@ -354,18 +354,18 @@ body {
 }
 
 .contact-item a {
-    color: #8b4513;
+    color: #2e7d32;
     text-decoration: none;
     transition: color 0.3s ease;
 }
 
 .contact-item a:hover {
-    color: #d4a574;
+    color: #81c784;
 }
 
 .hours-info h3 {
     font-family: 'Playfair Display', serif;
-    color: #2c1810;
+    color: #1a4c32;
     margin-bottom: 1.5rem;
     font-size: 1.5rem;
 }
@@ -389,7 +389,7 @@ body {
 
 .hour-item span:first-child {
     font-weight: 600;
-    color: #2c1810;
+    color: #1a4c32;
 }
 
 .hour-item span:last-child {
@@ -398,9 +398,9 @@ body {
 
 /* Footer */
 .footer {
-    background: linear-gradient(135deg, #2c1810 0%, #8b4513 100%);
+    background: linear-gradient(135deg, #1a4c32 0%, #2e7d32 100%);
     padding: 2rem 20px;
-    color: #f5e6d3;
+    color: #e8f5e8;
 }
 
 .footer-content {
@@ -413,7 +413,7 @@ body {
 
 .footer-logo h3 {
     font-family: 'Playfair Display', serif;
-    color: #d4a574;
+    color: #81c784;
     margin-bottom: 0.5rem;
 }
 
@@ -433,7 +433,7 @@ body {
         left: -100%;
         top: 80px;
         flex-direction: column;
-        background: #2c1810;
+        background: #1a4c32;
         width: 100%;
         text-align: center;
         transition: 0.3s;
@@ -515,7 +515,7 @@ html {
     width: 20px;
     height: 20px;
     border: 3px solid #f3f3f3;
-    border-top: 3px solid #8b4513;
+    border-top: 3px solid #2e7d32;
     border-radius: 50%;
     animation: spin 1s linear infinite;
 }
